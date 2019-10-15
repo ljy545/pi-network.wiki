@@ -61,7 +61,7 @@
 第五步：邀请码填写：wuhh123
 
 
-![7](https://github.com/ljy545/pi-network/blob/master/ 7.jpg)
+![7](https://github.com/ljy545/pi-network/blob/master/7.jpg)
 
 
  
@@ -69,27 +69,31 @@
  
 
 
-![8](https://github.com/ljy545/pi-network/blob/master/ 8.jpg)
+![8](https://github.com/ljy545/pi-network/blob/master/8.jpg)
  
 
 
-![9](https://github.com/ljy545/pi-network/blob/master/ 9.jpg)
+![9](https://github.com/ljy545/pi-network/blob/master/9.jpg)
 注册后，需要进行手机号验证，操作流程：
 
-![10](https://github.com/ljy545/pi-network/blob/master/ 10.jpg)
+![10](https://github.com/ljy545/pi-network/blob/master/10.jpg)
 
-![11](https://github.com/ljy545/pi-network/blob/master/ 11.jpg)
+![11](https://github.com/ljy545/pi-network/blob/master/11.jpg)
 
-![12](https://github.com/ljy545/pi-network/blob/master/ 12.jpg)
+![12](https://github.com/ljy545/pi-network/blob/master/12.jpg)
 
-![13](https://github.com/ljy545/pi-network/blob/master/ 13.jpg)
+![13](https://github.com/ljy545/pi-network/blob/master/13.jpg)
 
-![14](https://github.com/ljy545/pi-network/blob/master/ 14.jpg)
+
 
 点【START】后，手机会弹出发短信的界面，此时短信内容不变（正常是4位验证数字，记住不要更改这4位数字），在上面的短信接收方为美国或英国服务器的一串号码（如果没有则手动输入+16508220314或者写00+16508220314或+447723473314或者写00+447723473314），把短信成功发出去后即可完成验证。显示界面如下：
 
-
-
+![14](https://github.com/ljy545/pi-network/blob/master/14.jpg)
+手机认证遇到的问题
+3.1手机短信发不出去，输入号码无效。一是没有开通国际漫游，特别是二三线城市，容易出现这个问题，打手机运营商客服电话让其免费开通国际漫游。二是开通了国际漫游但手机运营商不认识//+是美国的号码，
+中国联通和中国电信一般手动输入美国号码：0016508220314，再把验证码发送出去。
+中国移动一般用英国的电话，手动输入英国号码：+447723473314,再把验证码发送出去。
+3.2 手机短信发出了，APP却在不断打转。一、你要用注册手机号发送短信，特别是手机双卡的，要用注册手机号发送。二、是手动输入美国电话号码0016508220314，再把验证码发送出去试试。三、把手机卡换到曾经认证成功的手机里，去做手机认证，有可能是手机的原因。四、前面三种方式都不行，打电话问手机运营商客服电话，问给美国发短信的格式怎么填写。
 温馨提示：一人一号，别shua号，后面有防刷机制，挖矿要趁早，越到后面挖矿越慢。还有记得每24小时内上去点一下【绿色闪电】去收矿！关于交易：官方给的解释，到第四个季度才会上线交易，所以现在先尽情的挖，去屯币吧！
 
 由于最近会员增加太快，服务器繁忙，上不了现在非常正常了，没有其它办法，只能：

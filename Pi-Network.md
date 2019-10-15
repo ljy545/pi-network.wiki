@@ -106,10 +106,11 @@
 ④关机重启再试，或者更换手机
 ⑤晚个把小时再试。
 
-不懂的加微信： wuming984723
+
 
 ![01](https://github.com/ljy545/pi-network/blob/master/01.jpg)
 
 ![02](https://github.com/ljy545/pi-network/blob/master/02.jpg)
 
 
+不懂的加微信： wuming984723

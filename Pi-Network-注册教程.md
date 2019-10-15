@@ -110,6 +110,6 @@
 
 ![01](https://github.com/ljy545/pi-network/blob/master/01.jpg)
 
-![02](https://github.com/ljy545/pi-network/blob/master/01.jpg)
+![02](https://github.com/ljy545/pi-network/blob/master/02.jpg)
 
 

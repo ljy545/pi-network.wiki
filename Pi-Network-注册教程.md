@@ -10,7 +10,6 @@
  
 
  
-
 注册步骤：
 
 1、打开App，可以选择使用facebook或且手机号注册，推荐使用手机号。
@@ -42,15 +41,56 @@
 
 美国账户：j7m13d8@icloud.com 密码：Aa112211
 
-  
+ 
+
+图解注册教程：
+
+ 
+![2](https://github.com/ljy545/pi-network/blob/master/2.jpg)
+
+2![3](https://github.com/ljy545/pi-network/blob/master/3.jpg)
+
+![4](https://github.com/ljy545/pi-network/blob/master/4.jpg)
+
+![5](https://github.com/ljy545/pi-network/blob/master/5.jpg)
+
+![6](https://github.com/ljy545/pi-network/blob/master/6.jpg)
+
+ 
+
+第五步：邀请码填写：wuhh123
 
 
-注册后，需要进行手机号验证，以后交易需要，操作流程：
+![7](https://github.com/ljy545/pi-network/blob/master/ 7.jpg)
+
+
+ 
+
+ 
+
+
+![8](https://github.com/ljy545/pi-network/blob/master/ 8.jpg)
+ 
+
+
+![9](https://github.com/ljy545/pi-network/blob/master/ 9.jpg)
+注册后，需要进行手机号验证，操作流程：
+
+![10](https://github.com/ljy545/pi-network/blob/master/ 10.jpg)
+
+![11](https://github.com/ljy545/pi-network/blob/master/ 11.jpg)
+
+![12](https://github.com/ljy545/pi-network/blob/master/ 12.jpg)
+
+![13](https://github.com/ljy545/pi-network/blob/master/ 13.jpg)
+
+![14](https://github.com/ljy545/pi-network/blob/master/ 14.jpg)
 
 点【START】后，手机会弹出发短信的界面，此时短信内容不变（正常是4位验证数字，记住不要更改这4位数字），在上面的短信接收方为美国或英国服务器的一串号码（如果没有则手动输入+16508220314或者写00+16508220314或+447723473314或者写00+447723473314），把短信成功发出去后即可完成验证。显示界面如下：
 
 
-温馨提示：一人一号，别shua号，后面有防刷机制，挖矿要趁早，越到后面挖矿越慢。还有记得每24小时内上去点一下【绿色闪电】去收矿！关于交易：官方给的解释，到第四个季度才会上线交易（2020年3月14号），所以现在先尽情的挖，去屯币吧！
+
+温馨提示：一人一号，别shua号，后面有防刷机制，挖矿要趁早，越到后面挖矿越慢。还有记得每24小时内上去点一下【绿色闪电】去收矿！关于交易：官方给的解释，到第四个季度才会上线交易，所以现在先尽情的挖，去屯币吧！
 
 由于最近会员增加太快，服务器繁忙，上不了现在非常正常了，没有其它办法，只能：
 ①刷新多试，
